@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 disabled:opacity-40; }
+  .btn-pri { @apply border-transparent bg-gradient-to-br from-indigo-500 to-fuchsia-500 text-white shadow-md shadow-indigo-500/30 hover:opacity-90 hover:bg-transparent; }
+  .btn-on { @apply border-indigo-500 bg-indigo-50 text-indigo-700; }
+  .inp { @apply w-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm text-slate-900; }
+  .lbl { @apply mb-1 mt-3 block text-[11px] font-bold uppercase tracking-wide text-slate-500; }
+}
